@@ -1,0 +1,6 @@
+{
+  "name": "King Pixargame",
+  "description": "A virtual-points number game hub featuring five game zones, 1-100 number selection, Hindi and English support, user profiles, and an admin management panel with customizable QR codes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

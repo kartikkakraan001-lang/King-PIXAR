@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">King Pixargame</string>
+    <string name="brand_title">KING PIXARGAME</string>
+    <string name="brand_tagline">Royal Virtual Points Hub</string>
+    <string name="virtual_points_notice">Virtual entertainment points only. No real-money betting or gambling.</string>
+    <string name="language_english">English</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_wallet">Points</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_admin">Admin</string>
+    <string name="game_faridabad">FARIDABAD</string>
+    <string name="game_ghaziabad">GHAZIABAD</string>
+    <string name="game_gali">GALI</string>
+    <string name="game_disawar">DISAWAR</string>
+    <string name="game_delhi_bazar">DELHI BAZAR</string>
+</resources>
